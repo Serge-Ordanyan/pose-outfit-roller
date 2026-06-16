@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pose & Outfit Roller</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div>
+          <h1>Pose &amp; Outfit Roller</h1>
+        </div>
+        <div class="tag">randomizer</div>
+      </header>
+
+      <div class="columns">
+        <section class="panel" id="panel-positions">
+          <h2>Positions</h2>
+          <div class="sub">upload poses, numbered in upload order</div>
+          <label class="drop" id="drop-positions">
+            <input type="file" id="input-positions" accept="image/*" multiple />
+            <div class="drop-label">
+              <strong>Click to upload</strong> or drag images here
+            </div>
+          </label>
+          <div class="grid" id="grid-positions"></div>
+          <div class="empty-note" id="empty-positions">No positions yet</div>
+        </section>
+
+        <section class="panel" id="panel-clothes">
+          <h2>Clothes</h2>
+          <div class="sub">upload outfits, numbered in upload order</div>
+          <label class="drop" id="drop-clothes">
+            <input type="file" id="input-clothes" accept="image/*" multiple />
+            <div class="drop-label">
+              <strong>Click to upload</strong> or drag images here
+            </div>
+          </label>
+          <div class="grid" id="grid-clothes"></div>
+          <div class="empty-note" id="empty-clothes">No clothes yet</div>
+        </section>
+      </div>
+
+      <div class="result-stage">
+        <div class="result-title">Result</div>
+        <div class="results">
+          <div class="result-card" id="card-position">
+            <div class="role">Position</div>
+            <div class="frame" id="frame-position">
+              <div class="placeholder">—</div>
+            </div>
+            <div class="big-num" id="num-position">--</div>
+          </div>
+          <div class="result-card" id="card-clothes">
+            <div class="role">Clothes</div>
+            <div class="frame" id="frame-clothes">
+              <div class="placeholder">—</div>
+            </div>
+            <div class="big-num" id="num-clothes">--</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="roll-btn" id="roll-btn" disabled>Randomize</button>
+      <div class="count-note" id="count-note">add images to both sides</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
